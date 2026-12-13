@@ -32,7 +32,7 @@ body:before{z-index:-3;background:radial-gradient(circle at 80% 8%,rgba(240,68,4
 .logo{font-weight:500;color:var(--text)}
 .logo-bars{gap:2px}.logo-bars i{border-radius:0;background:var(--lime)}
 .desktop-nav a,.nav-cta{color:var(--text);font-weight:500}
-.desktop-nav a:hover,.nav-cta:hover{color:var(--blue)}
+.desktop-nav a:hover,.nav-cta:hover{color:var(--lime)}
 .nav-cta{border:2px solid var(--text);box-shadow:3px 3px 0 var(--text);background:#ffbd2e}
 .nav-cta span{color:var(--text)}
 .mobile-menu-button{border:2px solid var(--text);box-shadow:3px 3px 0 var(--text);background:#ffbd2e;color:var(--text)}
@@ -47,7 +47,7 @@ h1{letter-spacing:-.09em}
 h1 em,.section-heading em,.contact-heading em,.project-word em{color:var(--lime);text-shadow:2px 2px 0 var(--text)}
 .button{border:2px solid var(--text);box-shadow:4px 4px 0 var(--text);font-weight:500;transition:transform .2s,box-shadow .2s,background .2s}
 .button-fill{background:var(--lime);color:#fff;border-color:var(--text)}
-.button-fill:hover{background:var(--blue);color:#fff}
+.button-fill:hover{background:var(--pink);color:var(--text)}
 .underlink{color:var(--text);border-bottom:1px solid var(--text);padding-bottom:4px}
 .underlink span{color:var(--lime)}
 .hero-art{filter:saturate(1.25)}
