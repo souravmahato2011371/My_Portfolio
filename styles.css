@@ -126,3 +126,6 @@ footer{border-top:2px solid var(--text);color:var(--muted)}
  .grain{display:none}
 }
 @media(prefers-reduced-motion:reduce){.hero-bg,.hero-art,.art-ring,.nodes{animation:none!important}}
+
+/* Remove the default blue flash when tapping controls on touchscreens. */
+*{-webkit-tap-highlight-color:transparent}
